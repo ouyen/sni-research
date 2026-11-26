@@ -1,0 +1,12 @@
+{
+  "candidate_count": 331,
+  "all_candidates_dns_attempted": true,
+  "raw_probe_count": 5107,
+  "actual_clienthello_assertions_passed": 4637,
+  "certificate_fingerprints_verified": true,
+  "incomplete_groups": [],
+  "missing_planned_groups": [],
+  "main_plan_complete": true,
+  "pending_supplemental_content": false,
+  "complete": true
+}

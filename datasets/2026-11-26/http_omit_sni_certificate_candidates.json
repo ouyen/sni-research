@@ -1,0 +1,1553 @@
+[
+  {
+    "hostname": "1lib.sk",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'1lib.sk\\' doesn\\'t match either of \\'*.1lib.by\\', \\'1lib.by\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "307": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'1lib.sk\\' doesn\\'t match either of \\'*.1lib.by\\', \\'1lib.by\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:5",
+          "raw/probes.jsonl:2485",
+          "raw/probes.jsonl:4178"
+        ],
+        "ip": "216.146.31.1",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "bandcamp.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'bandcamp.com\\' doesn\\'t match \\'n.sni-347-default.ssl.fastly.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'bandcamp.com\\' doesn\\'t match \\'n.sni-347-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:79",
+          "raw/probes.jsonl:2604",
+          "raw/probes.jsonl:4295"
+        ],
+        "ip": "151.101.193.91",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'bandcamp.com\\' doesn\\'t match \\'n.sni-347-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:83",
+          "raw/probes.jsonl:2606",
+          "raw/probes.jsonl:4299"
+        ],
+        "ip": "151.101.65.91",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "cdn.steamcommunity.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'cdn.steamcommunity.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'cdn.steamcommunity.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:916",
+          "raw/probes.jsonl:2334",
+          "raw/probes.jsonl:4039"
+        ],
+        "ip": "184.28.81.137",
+        "path": "/public/shared/css/motiva_sans.css",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'cdn.steamcommunity.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:943",
+          "raw/probes.jsonl:2354",
+          "raw/probes.jsonl:4052"
+        ],
+        "ip": "184.28.81.147",
+        "path": "/public/shared/css/motiva_sans.css",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "donate.epochtimes.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'donate.epochtimes.com\\' doesn\\'t match \\'es-donate.theepochtimes.com\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'donate.epochtimes.com\\' doesn\\'t match \\'es-donate.theepochtimes.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:215",
+          "raw/probes.jsonl:2744",
+          "raw/probes.jsonl:4438"
+        ],
+        "ip": "34.110.146.84",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "gist.github.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gist.github.com\\' doesn\\'t match either of \\'github.com\\', \\'www.github.com\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "http_status_counts": {
+          "200": 4
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gist.github.com\\' doesn\\'t match either of \\'github.com\\', \\'www.github.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:311",
+          "raw/probes.jsonl:2854",
+          "raw/probes.jsonl:4545",
+          "raw/confirm.jsonl:18"
+        ],
+        "ip": "20.169.109.160",
+        "path": "/discover",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gist.github.com\\' doesn\\'t match either of \\'github.com\\', \\'www.github.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/confirm.jsonl:2",
+          "raw/confirm.jsonl:8",
+          "raw/confirm.jsonl:13"
+        ],
+        "ip": "172.182.252.133",
+        "path": "/discover",
+        "ip_origin": "previous_doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "i.epochtimes.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'i.epochtimes.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'i.epochtimes.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:384",
+          "raw/probes.jsonl:2915",
+          "raw/probes.jsonl:4607"
+        ],
+        "ip": "23.45.173.143",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'i.epochtimes.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:385",
+          "raw/probes.jsonl:2916",
+          "raw/probes.jsonl:4608"
+        ],
+        "ip": "23.45.173.135",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "ingest.twitch.tv",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ingest.twitch.tv\\' doesn\\'t match \\'us-west-2.prod.fi.contribute.live-video.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ingest.twitch.tv\\' doesn\\'t match \\'us-west-2.prod.fi.contribute.live-video.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:425",
+          "raw/probes.jsonl:2960",
+          "raw/probes.jsonl:4651"
+        ],
+        "ip": "52.41.12.122",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ingest.twitch.tv\\' doesn\\'t match \\'us-west-2.prod.fi.contribute.live-video.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:426",
+          "raw/probes.jsonl:2964",
+          "raw/probes.jsonl:4653"
+        ],
+        "ip": "18.236.30.8",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ingest.twitch.tv\\' doesn\\'t match \\'us-west-2.prod.fi.contribute.live-video.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:427",
+          "raw/probes.jsonl:2969",
+          "raw/probes.jsonl:4661"
+        ],
+        "ip": "2600:1f14:3d1f:f01:542a:b4e8:97f2:2e10",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "irc-ws.chat.twitch.tv",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'irc-ws.chat.twitch.tv\\' doesn\\'t match either of \\'websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\', \\'*.websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'irc-ws.chat.twitch.tv\\' doesn\\'t match either of \\'websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\', \\'*.websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:442",
+          "raw/probes.jsonl:2979",
+          "raw/probes.jsonl:4669"
+        ],
+        "ip": "35.82.110.254",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'irc-ws.chat.twitch.tv\\' doesn\\'t match either of \\'websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\', \\'*.websocket-5.us-west-2.prod.twitchircedge.twitch.a2z.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:444",
+          "raw/probes.jsonl:2982",
+          "raw/probes.jsonl:4672"
+        ],
+        "ip": "35.166.17.117",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "link.twitch.tv",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'link.twitch.tv\\' doesn\\'t match either of \\'bit.ly\\', \\'www.bit.ly\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'link.twitch.tv\\' doesn\\'t match either of \\'bit.ly\\', \\'www.bit.ly\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:460",
+          "raw/probes.jsonl:2998",
+          "raw/probes.jsonl:4692"
+        ],
+        "ip": "67.199.248.12",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'link.twitch.tv\\' doesn\\'t match either of \\'bit.ly\\', \\'www.bit.ly\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:469",
+          "raw/probes.jsonl:2999",
+          "raw/probes.jsonl:4693"
+        ],
+        "ip": "67.199.248.13",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "mastodon.social",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mastodon.social\\' doesn\\'t match \\'m.sni-311-default.ssl.fastly.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mastodon.social\\' doesn\\'t match \\'m.sni-311-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:477",
+          "raw/probes.jsonl:3019",
+          "raw/probes.jsonl:4711"
+        ],
+        "ip": "151.101.65.55",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mastodon.social\\' doesn\\'t match \\'m.sni-311-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:480",
+          "raw/probes.jsonl:3018",
+          "raw/probes.jsonl:4712"
+        ],
+        "ip": "151.101.129.55",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mastodon.social\\' doesn\\'t match \\'m.sni-311-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:481",
+          "raw/probes.jsonl:3021",
+          "raw/probes.jsonl:4714"
+        ],
+        "ip": "2a04:4e42::311",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "mega.io",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mega.io\\' doesn\\'t match either of \\'*.static.mega.co.nz\\', \\'static.mega.co.nz\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mega.io\\' doesn\\'t match either of \\'*.static.mega.co.nz\\', \\'static.mega.co.nz\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:519",
+          "raw/probes.jsonl:3053",
+          "raw/probes.jsonl:4747"
+        ],
+        "ip": "94.24.37.162",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mega.io\\' doesn\\'t match either of \\'*.static.mega.co.nz\\', \\'static.mega.co.nz\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:942",
+          "raw/probes.jsonl:2391",
+          "raw/probes.jsonl:4084"
+        ],
+        "ip": "66.203.127.23",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'mega.io\\' doesn\\'t match either of \\'*.static.mega.co.nz\\', \\'static.mega.co.nz\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:946",
+          "raw/probes.jsonl:2389",
+          "raw/probes.jsonl:4090"
+        ],
+        "ip": "2001:678:25c:2215::552",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "ms-sso.copilot.microsoft.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:538",
+          "raw/probes.jsonl:3090",
+          "raw/probes.jsonl:4766"
+        ],
+        "ip": "20.190.190.195",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:540",
+          "raw/probes.jsonl:3091",
+          "raw/probes.jsonl:4769"
+        ],
+        "ip": "20.190.190.196",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:546",
+          "raw/probes.jsonl:3098",
+          "raw/probes.jsonl:4775"
+        ],
+        "ip": "2603:1037:1:128::9",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "nyaa.si",
+    "certificate_errors": [
+      "{'chain': False, 'original_hostname': None, 'error': 'self-signed certificate', 'verify_code': 18}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "http_status_counts": {
+          "200": 4
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': False, 'original_hostname': None, 'error': 'self-signed certificate', 'verify_code': 18}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:565",
+          "raw/probes.jsonl:579",
+          "raw/probes.jsonl:3089",
+          "raw/probes.jsonl:3099",
+          "raw/probes.jsonl:4793",
+          "raw/probes.jsonl:4799",
+          "raw/confirm.jsonl:16",
+          "raw/confirm.jsonl:19"
+        ],
+        "ip": "186.2.163.20",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "onedrive.live.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:560",
+          "raw/probes.jsonl:3104",
+          "raw/probes.jsonl:4792"
+        ],
+        "ip": "13.107.137.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:561",
+          "raw/probes.jsonl:3105",
+          "raw/probes.jsonl:4791"
+        ],
+        "ip": "13.107.139.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "scratch.mit.edu",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'scratch.mit.edu\\' doesn\\'t match \\'d.sni-645-default.ssl.fastly.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'scratch.mit.edu\\' doesn\\'t match \\'d.sni-645-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:654",
+          "raw/probes.jsonl:3193",
+          "raw/probes.jsonl:4883"
+        ],
+        "ip": "151.101.194.133",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 6
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'scratch.mit.edu\\' doesn\\'t match \\'d.sni-645-default.ssl.fastly.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:1480",
+          "raw/probes.jsonl:3194",
+          "raw/probes.jsonl:4884",
+          "raw/confirm.jsonl:1",
+          "raw/confirm.jsonl:6",
+          "raw/confirm.jsonl:11"
+        ],
+        "ip": "151.101.2.133",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "singlelogin.re",
+    "certificate_errors": [
+      "{'chain': False, 'original_hostname': None, 'error': 'certificate has expired', 'verify_code': 10}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "503": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': False, 'original_hostname': None, 'error': 'certificate has expired', 'verify_code': 10}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:650",
+          "raw/probes.jsonl:655",
+          "raw/probes.jsonl:3197",
+          "raw/probes.jsonl:3201",
+          "raw/probes.jsonl:4893",
+          "raw/probes.jsonl:4897"
+        ],
+        "ip": "176.123.7.105",
+        "path": "/",
+        "ip_origin": "rule_override:176.123.7.105"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': False, 'original_hostname': None, 'error': 'certificate has expired', 'verify_code': 10}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:652",
+          "raw/probes.jsonl:664",
+          "raw/probes.jsonl:3195",
+          "raw/probes.jsonl:3212",
+          "raw/probes.jsonl:4886",
+          "raw/probes.jsonl:4911"
+        ],
+        "ip": "103.224.182.238",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "skyapi.onedrive.live.com",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'skyapi.onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'skyapi.onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:663",
+          "raw/probes.jsonl:3209",
+          "raw/probes.jsonl:4895"
+        ],
+        "ip": "150.171.22.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'skyapi.onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:665",
+          "raw/probes.jsonl:3208",
+          "raw/probes.jsonl:4896"
+        ],
+        "ip": "2620:1ec:50::11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  {
+    "hostname": "vercel.app",
+    "certificate_errors": [
+      "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'vercel.app\\' doesn\\'t match \\'no-sni.vercel-infra.com\\'\",)'}"
+    ],
+    "requires_omit_sni": true,
+    "requires_ip_override": false,
+    "approved": false,
+    "evidence": [
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "308": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'vercel.app\\' doesn\\'t match \\'no-sni.vercel-infra.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:769",
+          "raw/probes.jsonl:3315",
+          "raw/probes.jsonl:5005"
+        ],
+        "ip": "216.198.79.67",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "omit",
+        "sni": null,
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "308": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'vercel.app\\' doesn\\'t match \\'no-sni.vercel-infra.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:774",
+          "raw/probes.jsonl:3316",
+          "raw/probes.jsonl:5015"
+        ],
+        "ip": "64.29.17.67",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  }
+]

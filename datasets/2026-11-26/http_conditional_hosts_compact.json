@@ -1,0 +1,973 @@
+[
+  {
+    "hostname": "app-api.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.158",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "app.twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.2.167",
+      "151.101.66.167"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.66.167"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.2.167",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "302": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "assets.twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.194.214",
+      "151.101.2.214"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.2.214"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.194.214",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "404": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "bbc.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.128.81",
+      "151.101.192.81",
+      "2a04:4e42:200::81"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.128.81",
+      "151.101.192.81"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "2a04:4e42:200::81",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "canary.discord.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.128.233",
+      "162.159.138.232"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.128.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.138.232",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "200": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "cdn-canary.discordapp.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.129.233",
+      "162.159.130.233"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "162.159.129.233",
+      "162.159.130.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.133.233",
+        "ip_origin": "rule_override:discordapp.com.cdn.cloudflare.net",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "cdn.discordapp.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.129.233",
+      "162.159.135.233"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.129.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.135.233",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "dic.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.155",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "discord.gg",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.130.234",
+      "162.159.136.234"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.130.234"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.136.234",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "discordapp.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.133.233",
+      "162.159.134.233"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.133.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.134.233",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "embed.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.161",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "engineering.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.158",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "421": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "exhentai.org",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.21.56.202",
+      "172.67.187.219",
+      "2606:4700:3034::6815:38ca"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.21.56.202",
+      "172.67.187.219",
+      "2606:4700:3034::6815:38ca"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "178.175.128.252",
+        "ip_origin": "rule_override:178.175.128.252",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "302": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "factory.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.161",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "gn-web-assets.api.bbc.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "13.249.126.107",
+      "13.249.126.119"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "13.249.126.107",
+      "13.249.126.119"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "13.249.126.107",
+        "ip_origin": "doh_original",
+        "mode": "replace",
+        "sni": "static-web-assets.gnl-common.bbcverticals.com",
+        "certificate_exception": true,
+        "statuses": {
+          "403": 3
+        }
+      },
+      {
+        "ip": "13.249.126.119",
+        "ip_origin": "doh_original",
+        "mode": "replace",
+        "sni": "static-web-assets.gnl-common.bbcverticals.com",
+        "certificate_exception": true,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "gql.twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.2.214",
+      "151.101.66.214"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.2.214"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.66.214",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "400": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "greasyfork.org",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.21.33.155",
+      "172.67.164.117",
+      "2606:4700:3032::ac43:a475"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.21.33.155",
+      "172.67.164.117",
+      "2606:4700:3032::ac43:a475"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "50.116.4.196",
+        "ip_origin": "rule_override:update.greasyfork.org",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "i.stack.imgur.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "198.252.206.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "198.252.206.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.196.193",
+        "ip_origin": "rule_override:151.101.196.193",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": true,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "images-ext-1.discordapp.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.130.232",
+      "162.159.133.232"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.130.232"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.133.232",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": true,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "images-ext-2.discordapp.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.129.232",
+      "162.159.130.232"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.130.232"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.129.232",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": true,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "imp.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.155",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "instagram.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "157.240.11.174",
+      "2a03:2880:f20d:1e5:face:b00c:0:4420"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "157.240.11.174"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "2a03:2880:f20d:1e5:face:b00c:0:4420",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "link.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.158",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "m.twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.130.214",
+      "151.101.2.214"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.2.214"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.130.214",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "200": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "market.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.161",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "421": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "oauth.secure.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.155",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "pax.discord.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.128.233",
+      "162.159.135.232"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.128.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.135.232",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "302": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "player.twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.194.167",
+      "151.101.2.167"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.2.167"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.194.167",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "302": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "ptb.discordapp.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.129.233",
+      "162.159.130.233"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.130.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.129.233",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "reddit.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.1.140",
+      "151.101.129.140",
+      "2a04:4e42:200::396"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.1.140",
+      "151.101.129.140"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "2a04:4e42:200::396",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      },
+      {
+        "ip": "2a04:4e42:200::396",
+        "ip_origin": "doh_original",
+        "mode": "replace",
+        "sni": "baidu.com",
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "redditmedia.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.129.140",
+      "151.101.193.140",
+      "2a04:4e42:600::396"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.129.140",
+      "151.101.193.140"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "2a04:4e42:600::396",
+        "ip_origin": "doh_original",
+        "mode": "replace",
+        "sni": "baidu.com",
+        "certificate_exception": true,
+        "statuses": {
+          "301": 3
+        }
+      },
+      {
+        "ip": "2a04:4e42:600::396",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": true,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "sketch.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.161",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "support.discord.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.135.232",
+      "162.159.136.232"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.135.232"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.136.232",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "302": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "twitch.tv",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "151.101.130.167",
+      "151.101.2.167"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "151.101.2.167"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "151.101.130.167",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "301": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "url9624.discordapp.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.129.233",
+      "162.159.130.233"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "162.159.129.233",
+      "162.159.130.233"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.135.233",
+        "ip_origin": "rule_override:discordapp.com.cdn.cloudflare.net",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "404": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "v2ex.com",
+    "original_http_observed_native_endpoint": true,
+    "native_ips": [
+      "172.66.133.207",
+      "172.66.137.6",
+      "2606:4700:10::ac42:8906"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [],
+    "working_endpoints": [
+      {
+        "ip": "172.66.133.207",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "200": 3
+        }
+      },
+      {
+        "ip": "172.66.137.6",
+        "ip_origin": "doh_original",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "200": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "www.pixiv.net",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "requires_rule_ip_override": true,
+    "omit_unverified_native_ips": [
+      "104.18.42.239",
+      "172.64.145.17"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "210.140.139.155",
+        "ip_origin": "rule_override:pixiv.me",
+        "mode": "omit",
+        "sni": null,
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  },
+  {
+    "hostname": "www.quora.com",
+    "original_http_observed_native_endpoint": false,
+    "native_ips": [
+      "162.159.152.17",
+      "162.159.153.247"
+    ],
+    "requires_rule_ip_override": false,
+    "omit_unverified_native_ips": [
+      "162.159.152.17",
+      "162.159.153.247"
+    ],
+    "working_endpoints": [
+      {
+        "ip": "162.159.153.247",
+        "ip_origin": "doh_original",
+        "mode": "replace",
+        "sni": "fs.quoracdn.net",
+        "certificate_exception": false,
+        "statuses": {
+          "403": 3
+        }
+      }
+    ]
+  }
+]

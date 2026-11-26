@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-26T13:17:44.856822+00:00",
+  "total_hosts": 331,
+  "criterion": "any HTTP status; repeated same-IP comparisons; original SNI success does not exclude capability",
+  "classifications": {
+    "direct_omit_with_certificate_exception": 50,
+    "direct_omit_strict": 91,
+    "intermittent_only": 44,
+    "no_adjusted_http_observed": 80,
+    "omit_ip_conditional": 51,
+    "no_public_endpoint": 12,
+    "replacement_verified_omission_not_verified": 3
+  },
+  "confirmed_sni_sensitive_difference_hosts": 94,
+  "records_with_target_connections": 319,
+  "raw_probe_records": 5107
+}

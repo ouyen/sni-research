@@ -1,0 +1,108 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "issues": [
+      {
+        "id": null,
+        "url": "https://github.com/BeyondDimension/SteamTools/issues/4160",
+        "title": "[Bug] Steam 好友头像无法加载：avatars.steamstatic.com 的上游连接全部失败（SNI 被精确封锁，需上游改写）",
+        "issue_number": 4160,
+        "body": "环境\n操作系统: Windows 11 Pro 26200\nWatt Toolkit 版本: 3.1.0（Steam++_v3.1.0_win_x64.exe，SHA256 EDAC49338697EA4F3EBC0B5BADC7DDAA91EB1BF0C97ED16F4CBA37F8D543B911）\nSteam: 最新版，安装在 D:\\s\n网络: 中国大陆电信/联通宽带，无代理，直连\n加速项: 已开启「Steam 社区」加速，Steam++.Accelerator 正常监听 443/80，hosts 已写入 22 条劫持规则\n现象\n开启 Steam 社区加速并彻底重启 Steam 后：\n\n✅ Steam 社区页面、商店、api.steampowered.com 均恢复正常\n❌ 好友头像全部空白，一直无法加载\nD:\\s\\config\\avatarcache\\ 里只有 1 个文件（自己的头像 76561199758490928.png），好友的头像一个都没有\nSteam CEF 日志持续请求 \n[https://avatars.steamstatic.com/<hash>_medium.jpg](https://avatars.steamstatic.com/%3Chash%3E_medium.jpg)\n关键发现\n1. 加速器的规则表覆盖了 akamai 变体，但没有正确覆盖 Steam 客户端实际使用的域名\nhosts 里写入的 22 条规则包含：\n\n代码块\n\n\n127.0.0.1 avatars.akamai.steamstatic.com      ← 有这个\n127.0.0.1 avatars.st.dl.eccdnx.com\n127.0.0.1 steamcommunity.com\n...\n但没有 avatars.steamstatic.com。\n\n而 Steam 客户端实际请求的是 avatars.steamstatic.com（不是 akamai 变体）。这可以由 Steam 的 httpcache 内容证实——在其中检索 avatars.steamstatic.com 命中 798 次，且 CEF 日志里全部是：\n\n代码块\n\n\nNetworkDelegate::NotifyBeforeURLRequest: https://avatars.steamstatic.com/a594861b19b2b806871a7d3882fa206eb61e55f9_medium.jpg\nNetworkDelegate::NotifyBeforeURLRequest: https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg\n...\n2. 手动把请求打到加速器时，加速器返回 502，上游全部连不上\nbash\n\n\ncurl -k --resolve \"avatars.steamstatic.com:443:127.0.0.1\" \\\n  \"https://avatars.steamstatic.com/a594861b19b2b806871a7d3882fa206eb61e55f9_medium.jpg\"\n响应 502，body：\n\n代码块\n\n\nRequest:Could not find any IP that can be successfully connected.\n(Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。)\n(avatars.steamstatic.com:443)\n说明：加速器确实匹配到了 avatars.steamstatic.com 的规则（否则会返回 404 而不是这个上游错误），但它自己向该域名解析出的 IP 发起的连接被切断了。\n\n3. 对照组：同一个 CDN 的其他域名完全正常\nbash\n\n\n# 走加速器（127.0.0.1:443）\ncurl -k --resolve \"avatars.akamai.steamstatic.com:443:127.0.0.1\" \\\n  \"https://avatars.akamai.steamstatic.com/a594861b19b2b806871a7d3882fa206eb61e55f9_medium.jpg\"\n# => HTTP 200, Content-Length: 3550, Content-Type: image/jpeg\n# 响应头包含: Server: WattToolkit\n\ncurl -k --resolve \"avatars.fastly.steamstatic.com:443:127.0.0.1\" \\\n  \"https://avatars.fastly.steamstatic.com/a594861b19b2b806871a7d3882fa206eb61e55f9_medium.jpg\"\n# => HTTP 200, 3550 bytes\n4. 根因：avatars.steamstatic.com 这个 SNI 字符串被精确封锁，与 IP 无关\n两个域名解析到完全相同的 IP：\n\n代码块\n\n\navatars.steamstatic.com        -> 146.75.47.52\navatars.fastly.steamstatic.com -> 146.75.47.52\n对同一个 IP、同一条路径、同一个文件，只改 SNI：\n\nbash\n\n\ncurl --resolve \"avatars.steamstatic.com:443:146.75.47.52\" \\\n  \"https://avatars.steamstatic.com/a594..._medium.jpg\"\n# => curl: (35) Recv failure: Connection was reset   ← 000\n\ncurl --resolve \"avatars.fastly.steamstatic.com:443:146.75.47.52\" \\\n  \"https://avatars.fastly.steamstatic.com/a594..._medium.jpg\"\n# => HTTP 200, 3550 bytes                            ← 正常\n同 IP、同路径，只有 SNI 不同，一个被 reset 一个 200。\n\n进一步用 6 个不同的 IP 段测试，只要 SNI 是 avatars.steamstatic.com 全部失败：\n\n代码块\n\n\navatars.steamstatic.com @ 146.75.47.52   -> 000\navatars.steamstatic.com @ 146.75.78.52   -> 000\navatars.steamstatic.com @ 151.101.0.52   -> 000\navatars.steamstatic.com @ 151.101.64.52  -> 000\navatars.steamstatic.com @ 151.101.128.52 -> 000\navatars.steamstatic.com @ 151.101.192.52 -> 000\navatars.steamstatic.com @ 23.59.72.185   -> 000\navatars.steamstatic.com @ 23.59.72.202   -> 000\navatars.steamstatic.com @ 23.45.72.135   -> 000\navatars.steamstatic.com @ 203.235.96.201 -> 000\navatars.steamstatic.com @ 199.232.0.52   -> 000\navatars.steamstatic.com @ 185.199.108.133-> 000\n因此：改 hosts、改 DNS、换 IP 全部无效，因为封锁发生在 TLS 握手的 SNI 字段上。\n\n建议的修复\n既然是加速器在本地终结 TLS 再转发上游，上游连接时使用的 SNI/Host 完全可以由加速器自己决定。建议为 avatars.steamstatic.com 增加一条上游改写规则：\n\n代码块\n\n\n匹配:  avatars.steamstatic.com\n上游:  avatars.fastly.steamstatic.com   （或 avatars.akamai.steamstatic.com）\n两者实测都能正常返回图片（3550 字节 _medium.jpg、19083 字节 _full.jpg），且 Fastly 的证书覆盖 *.steamstatic.com，改写后证书链仍然有效。\n\n具体实现可以是：\n\n在加速规则里支持「上游主机名（Upstream Host / SNI Override）」字段，命中时用该主机名建立上游 TLS 连接，但保留原始 Host 头；\n或者为这类域名提供一个「SNI 改写」的内置规则表，随规则 JSON 下发（LOCAL_ACCELERATE.json 已经支持按域名配置上游 IP，扩展成支持域名应该不难）。\n顺带建议：把 avatars.steamstatic.com 和 www.avatars.steamstatic.com 补进 hosts 劫持列表（当前只劫持了 avatars.akamai.steamstatic.com），否则这台机器上该域名的请求根本不会经过加速器。\n\n影响面\n这是中国大陆网络环境下 Steam 客户端的常见症状（社区里\"只有好友头像加载不出来、其他图片正常\"的提问很多）。修好后可以覆盖大量用户。\n\n补充信息\n加速器的 MITM 根证书 SteamTools Certificate 已正确安装到 LocalMachine\\Root 和 CurrentUser\\Root，有效期 2026-11-08 ~ 2027-09-05，未过期\n用 curl 直接访问加速器时会出现 CRYPT_E_NO_REVOCATION_CHECK（无法核查吊销状态），加 -k 即可绕过；推测 Steam 的 CEF 不受影响，仅作记录",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/BeyondDimension/SteamTools/issues/4160",
+        "display_title": "[Bug] Steam 好友头像无法加载：avatars.steamstatic.com 的上游连接全部失败（SNI 被精确封锁，需上游改写）"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/BeyondDimension/SteamTools/issues/606",
+        "title": "👑[Enhancement] 更多sni阻断网站的代理",
+        "issue_number": 606,
+        "body": "### 🥰 需求描述(Description)\n\n<!--\n详细地描述需求，让大家都能理解\n-->\nhttps://github.com/URenko/Accesser\n这个仓库里列出了已知的部分被sni阻断的网站，以及重定向的网址\n如果可以的话建议加入\n\n### 🧐 解决方案(Solution)\n\n<!--\n如果你有解决方案，在这里清晰地阐述\n-->\n\n### 🚑 其他信息(Other Information)\n\n<!--\n如截图等其他信息可以贴在这里\n-->",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/BeyondDimension/SteamTools/issues/606",
+        "display_title": "👑[Enhancement] 更多sni阻断网站的代理"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/BeyondDimension/SteamTools/issues/4149",
+        "title": "👑[Enhancement] 建议添加 huggingface.co 加速服务（重点：安卓版）",
+        "issue_number": 4149,
+        "body": "### 🥰 需求描述(Description)\n\n希望「网络加速」列表中加入 **huggingface.co** 及相关域名，特别希望**安卓版**（`net.steampp.app`）能支持，以便在手机上直接访问 Hugging Face Hub、登录账号、下载模型与数据集。\n\n**为什么单独提安卓版**\n\n- 桌面端有 Hosts / DNS 拦截 / 系统代理等多种接管方式，用户还能自己改 hosts 或挂二级代理绕过；安卓端只提供 `VPN`（tun2socks）与 `ProxyOnly` 两种代理模式，**能加速什么完全取决于服务端下发的加速项目列表**，用户端没有自行添加域名的入口。\n- 手机上使用 Hugging Face 官方 App、在 Termux 里 `pip install` 后 `hf download` 拉模型、或给本地 LLM 客户端下载权重，都是很常见的场景，而这些都无法靠修改 hosts 解决。\n\n**现状核查**\n\n我对 `https://api.steampp.net/api/accelerate/all` 做了检查（2026-10-25），返回 10 个分组共 58 个项目：\n\n> Steam 服务 / Twitch 直播 / Origin / Uplay / 公共 CDN / 国外验证码平台 / Github / Nexus Mods / 网盘服务 / 其它网站\n\n其中**没有任何 huggingface / hf.co / xethub 相关条目**（`platform` 参数 0~6 逐个试过，结果一致）。也就是说，这不是\"某项没勾选\"，而是列表里根本没有这一项。\n\n#2958、#2846、#3432 早在 2023 年就提过同样的需求，其中 #2958 至今 open；期间还有 #3672、#4121、#4131 反馈\"即使能勾选到 huggingface 也访问不了 / 502\"。综合来看，这个需求缺的不只是一条记录，而是**一套能真正打通的域名清单与转发策略**。\n\n与 #2958 的差异：本条聚焦安卓端的 VPN 模式落地，并补充 2025 年后 Hugging Face 新增的 Xet 存储链路，以及现有 502 反馈的排查方向。\n\n### 🧐 解决方案(Solution)\n\n**1. 域名清单（建议新增独立分组「Hugging Face」，或并入「其它网站」）**\n\nHugging Face 现在的链路比早年复杂很多，2025 年后默认走 Xet 存储，只加主站会出现\"网页能开、模型下不动\"的情况。建议按用途分层收录：\n\n- 主站与 API：`huggingface.co`、`www.huggingface.co`、`hf.co`\n- 文件下载（LFS CDN）：`cdn-lfs.huggingface.co`、`cdn-lfs-us-1.huggingface.co`、`cdn-lfs-eu-1.huggingface.co`、`cdn-lfs.hf.co`、`cdn-media.huggingface.co`、`cdn-media.hf.co`、`us.aws.cdn.hf.co`\n- Xet 存储（新版默认下载通道）：`cas-server.xethub.hf.co`、`cas-bridge.xethub.hf.co`、`transfer.xethub.hf.co`\n- 其它服务：`api-inference.huggingface.co`、`router.huggingface.co`、`datasets-server.huggingface.co`、`endpoints.huggingface.co`\n\n上述域名我逐个做了 DNS 解析确认均存在（A 记录齐全），可以直接进配置；实际可达性还需要维护者在中国大陆网络下用 `curl -I` 复核后取舍。\n\n**2. 安卓端实现注意点**\n\n- 安卓走的是 `ProxyMode.VPN` / `ProxyMode.ProxyOnly`（`src/ST.Client.Android/Services/Shadowsocks/VpnService.cs`、`ProxyForegroundService.cs` + `libtun2socks.so`），**不能像桌面端 Github 分组那样依赖固定 IP 直连字段**，那条路径靠改写 Hosts 生效，VPN 模式下不适用。\n- 建议使用 `ProxyType.Local`（本地反代）+ `MatchDomainNames` 域名匹配；若目标站有 SNI / Host 校验，配合 `FakeServerName` 复用证书。\n- Xet / LFS CDN 会返回 302 跳到 `*.hf.co` 的其它区域节点，建议允许通配 `*.hf.co`，否则首次跳转就会被丢回直连。\n\n**3. 关于 #4131 的 502**\n\n若确实是回源失败，可能原因是：回源时没有保留原始 `Host` / SNI（Hugging Face 前置是 Cloudflare / CloudFront，Host 不匹配会直接 502），或者只加速了主站而 302 之后的 CDN 域名走了直连。建议按\"主站 + CDN + Xet\"整组接入，验证时用 `hf download` 拉一个含 LFS 文件的小仓库（如 `openai-community/gpt2`）走完整链路，而不是只测首页能否打开。\n\n### 🚑 其他信息(Other Information)\n\n- 相关 issue：#2958（open）、#2846（open）、#3432（closed）、#3672、#4121、#4131\n- 版本：3.1.0\n- 主要诉求方为安卓端用户；桌面端如一并支持更好\n- 补充说明：`hf-mirror.com` 这类镜像只能解决下载，登录、模型页、Inference 仍需源站，因此镜像无法替代加速\n",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/BeyondDimension/SteamTools/issues/4149",
+        "display_title": "👑[Enhancement] 建议添加 huggingface.co 加速服务（重点：安卓版）"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/BeyondDimension/SteamTools/issues/3755",
+        "title": "👑[Enhancement] 请求添加AI工具加速",
+        "issue_number": 3755,
+        "body": "<!--\n发布前请先尝试在 Issuse 内搜索一下你的 Feature 是否已经被提出过，\n别忘了填写标题，标题要简短的描述 Feature\nBefore publishing, please try to search in issue to see if your feature has been proposed,\nDon't forget to fill in the title, which should briefly describe the feature\n-->\n\n### 🥰 需求描述(Description)\n\n\n希望添加常用AI工具加速，比如 gpt 、 gemini 、 grok 、 lmarena\n",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/BeyondDimension/SteamTools/issues/3755",
+        "display_title": "👑[Enhancement] 请求添加AI工具加速"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/BeyondDimension/SteamTools/issues/435",
+        "title": "👑[Enhancement] 希望能添加wikipedia加速功能",
+        "issue_number": 435,
+        "body": "### 🥰 需求描述(Description)\r\n\r\n<!--\r\n详细地描述需求，让大家都能理解\r\n-->\r\n如题，希望能加个wikipedia加速",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/BeyondDimension/SteamTools/issues/435",
+        "display_title": "👑[Enhancement] 希望能添加wikipedia加速功能"
+      }
+    ]
+  },
+  "isError": false
+}

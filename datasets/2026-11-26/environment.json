@@ -1,0 +1,25 @@
+{
+  "time": "2026-11-26T11:04:24.853539+00:00",
+  "timezone": [
+    "CST",
+    "CST"
+  ],
+  "platform": "Linux-6.1.0-35-amd64-x86_64-with-glibc2.36",
+  "python": "3.11.2",
+  "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "proxy_environment": {
+    "redacted": true,
+    "note": "Proxy environment existed; measurement sockets bypassed it."
+  },
+  "probe_proxy": false,
+  "transparent_middlebox": "unknown",
+  "dns": "authenticated Cloudflare DoH, no SNI, original hostname verification",
+  "ca_paths": "DefaultVerifyPaths(cafile='/usr/lib/ssl/cert.pem', capath='/usr/lib/ssl/certs', openssl_cafile_env='SSL_CERT_FILE', openssl_cafile='/usr/lib/ssl/cert.pem', openssl_capath_env='SSL_CERT_DIR', openssl_capath='/usr/lib/ssl/certs')",
+  "ip -brief address": "[REDACTED_LOCAL_NETWORK_CONFIGURATION]",
+  "ip route": "[REDACTED_LOCAL_NETWORK_CONFIGURATION]",
+  "ip -6 route": "[REDACTED_LOCAL_NETWORK_CONFIGURATION]",
+  "curl --version": "curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.16 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13\nRelease-Date: 2023-02-20, security patched: 7.88.1-10+deb12u12\nProtocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp\nFeatures: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM NTLM_WB PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd\n",
+  "openssl version": "OpenSSL 3.0.16 11 Feb 2025 (Library: OpenSSL 3.0.16 11 Feb 2025)\n",
+  "cat /etc/os-release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\nIMAGE_ID=live\nBUILD_ID=20250517T091304Z\n",
+  "cat /etc/resolv.conf": "[REDACTED_LOCAL_NETWORK_CONFIGURATION]"
+}

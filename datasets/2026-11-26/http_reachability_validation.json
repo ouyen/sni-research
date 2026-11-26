@@ -1,0 +1,9 @@
+{
+  "hosts": 331,
+  "confirmed_endpoint_mode_proofs": 187,
+  "same_ip_host_path_and_headers_verified": true,
+  "three_paired_rounds_verified": true,
+  "raw_logs_unchanged": true,
+  "new_network_tests": false,
+  "headers_before_tls_failure": "reconstructed from frozen endpoint plan; raw logger records headers only after handshake"
+}

@@ -1,0 +1,1 @@
+TARGETS=[{'hostname':'scratch.mit.edu','ip':'151.101.2.133','ip_origin':'rule_override:previous_authenticated_alias','path':'/'},{'hostname':'gist.github.com','ip':'172.182.252.133','ip_origin':'previous_doh_original','path':'/discover','replacement_sni':['baidu.com']}]

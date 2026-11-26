@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-26T11:18:56.453693+00:00",
+  "completed_round": 1,
+  "reason": "preserve HTTP titles and decode gzip for validation; schedule larger shared-IP groups first",
+  "request_identity_changed": false,
+  "probe_timeout_changed": false
+}

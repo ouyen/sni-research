@@ -1,0 +1,70 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "issues": [
+      {
+        "id": null,
+        "url": "https://github.com/URenko/Accesser/issues/116",
+        "title": "能不能搞个docker镜像？",
+        "issue_number": 116,
+        "body": "[OmegaRules_SNI_RST.sorl.zip](https://github.com/URenko/Accesser/files/11041076/OmegaRules_SNI_RST.sorl.zip)\r\n再整个SwitchyOmega的规则订阅。\r\n下级嵌套个GFWLIST就完事了。\r\n说起来Header Editor要用来干嘛？\r\n如果有东西要修复的话也可以在仓库里加个规则订阅。\r\nv2ray的dat也整上吧，下载的话应该能写成脚本。",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/URenko/Accesser/issues/116",
+        "display_title": "能不能搞个docker镜像？"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/URenko/Accesser/issues/132",
+        "title": "Steam社区报[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE]的解决方法（？",
+        "issue_number": 132,
+        "body": "今天心血来潮用这个工具想着上下Steam社区\r\n结果是报[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE]\r\n后面在[alter_hostname]中加入了\"steamcommunity.com\" = \"www.valvesoftware.com\"貌似就没问题了",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/URenko/Accesser/issues/132",
+        "display_title": "Steam社区报[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE]的解决方法（？"
+      },
+      {
+        "id": null,
+        "url": "https://github.com/URenko/Accesser/issues/60",
+        "title": "修改PAC",
+        "issue_number": 60,
+        "body": "我先直接修改PAC，可是它似乎不起作用，原来被RST的还是RST了；\r\n后来又改源码中的PAC，然后生成的exe还是无法使用？",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/URenko/Accesser/issues/60",
+        "display_title": "修改PAC"
+      }
+    ]
+  },
+  "isError": false
+}

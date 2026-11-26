@@ -1,0 +1,346 @@
+[
+  {
+    "file": "sources/302-official-manual.html",
+    "url": "https://www.dogfight360.com/blog/knowledge-base/steamcommunity_302_13_manual/",
+    "commit": null,
+    "collected_at": "2026-11-26T10:03:02.158434+00:00",
+    "sha256": "81829386de2dff34f57d4a16b46b5bfa8549158524b501fa966e6e2b547f6ad4",
+    "transport": "curl, existing environment HTTP proxy; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/302-rules.txt",
+    "url": "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json",
+    "commit": "7edb946125696164903e20c8a62a489d0edaec25",
+    "collected_at": "2026-11-26T10:02:45.230417+00:00",
+    "sha256": "ebb3e69a5a20537fa299a5fba7d1a07d6c89469ad118dc0b27c34eb16d55c814",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "third-party historical mirror, not current official release",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-cert-verify.txt",
+    "url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/utils/cert_verify.py",
+    "commit": "8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "collected_at": "2026-11-26T10:05:04.134588+00:00",
+    "sha256": "3df5694e8b072b294cea0cba69cb40f030f85e15dbaa76e7c99339267d69e20c",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-code.txt",
+    "url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/__init__.py",
+    "commit": "8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "collected_at": "2026-11-26T10:01:29.382352+00:00",
+    "sha256": "97bd30b9bcc31258950de287ef13197851f178089e7e53c0ea14cb481373dbfd",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-commit.txt",
+    "url": "https://api.github.com/repos/URenko/Accesser/commits/8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "commit": "8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "collected_at": "2026-11-26T10:01:15.238343+00:00",
+    "sha256": "eff721603d7fe40237f3be91a56aa10f6b9d52a493e42a28fa93efb131a6b572",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-issues.json",
+    "url": "https://github.com/URenko/Accesser/issues?q=steamcommunity",
+    "commit": null,
+    "collected_at": "2026-11-26T10:02:58.862431+00:00",
+    "sha256": "17e6bfc89b5b435bd29f2edd7a93071679d2af9093ce83d8db2861d6dbadf36f",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-pac.txt",
+    "url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+    "commit": "8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "collected_at": "2026-11-26T09:59:48.146304+00:00",
+    "sha256": "9fadda68ccb7a9b80d1ab38de3723fd06edd13d82949fcd0e772c210471262ca",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-rules.txt",
+    "url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "commit": "8602c3e6a50e0d51345aecca8860a59b87d70762",
+    "collected_at": "2026-11-26T09:59:48.122304+00:00",
+    "sha256": "bd1cb8da9f47f08f203616ad56a87e31f1d861dca71f097f122fddc14d7dc5cf",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/Accesser-tree.txt",
+    "url": "https://api.github.com/repos/URenko/Accesser/git/trees/8602c3e6a50e0d51345aecca8860a59b87d70762?recursive=1",
+    "commit": null,
+    "collected_at": "2026-11-26T10:04:41.734556+00:00",
+    "sha256": "ad50c99a0bc5c0c21b0c1562f32b692b53a1948f6db987c36455e0156856c71f",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/core-config.txt",
+    "url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "commit": "8882b035d859d0f9769df8eeb5d18fdb0e59f85a",
+    "collected_at": "2026-11-26T10:01:48.402366+00:00",
+    "sha256": "7e64d32b2a5f0a7e3fee9716fd985203c0dc9e481659b6b1ff88018049c427d8",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/core-defaults.txt",
+    "url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "commit": "8882b035d859d0f9769df8eeb5d18fdb0e59f85a",
+    "collected_at": "2026-11-26T10:02:45.286417+00:00",
+    "sha256": "2894aa4ddcc43a600b8319cff4ade105cce225c4c49fa4665e7cf3e462003666",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/core-sni-impl.txt",
+    "url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/mitmproxy/src/lib/interceptor/impl/req/sni.js",
+    "commit": "8882b035d859d0f9769df8eeb5d18fdb0e59f85a",
+    "collected_at": "2026-11-26T10:03:29.630465+00:00",
+    "sha256": "d80a9ae9807e39efbdaa45d15c4fe3dc309721f65b0f296a0f56e94b4adbeb6d",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/core-sni.txt",
+    "url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/mitmproxy/src/lib/proxy/tls/sniUtil.js",
+    "commit": "8882b035d859d0f9769df8eeb5d18fdb0e59f85a",
+    "collected_at": "2026-11-26T10:01:48.422366+00:00",
+    "sha256": "0147497843015776838d49b5ca62415fa70126290032f8026fad71e63ad61484",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/core-tree.txt",
+    "url": "https://api.github.com/repos/Blue-Frontier/ds-core/git/trees/8882b035d859d0f9769df8eeb5d18fdb0e59f85a?recursive=1",
+    "commit": null,
+    "collected_at": "2026-11-26T10:01:29.322352+00:00",
+    "sha256": "1885e2ee2d35b1688959fa338604e53bf7d07d7e665aa99db3d07dbc1b19657a",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/dev-issues.json",
+    "url": "https://github.com/docmirror/dev-sidecar/issues?q=SNI",
+    "commit": null,
+    "collected_at": "2026-11-26T10:02:59.782432+00:00",
+    "sha256": "82610d78d2566ab0d96841063d36dd881314d7c5277a097ee3bcd96c3bd19bbe",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/dev-modules.txt",
+    "url": "https://github.com/docmirror/dev-sidecar/blob/bf1d8986ae18aa741381722fad298f4d0f808b1d/.gitmodules",
+    "commit": "bf1d8986ae18aa741381722fad298f4d0f808b1d",
+    "collected_at": "2026-11-26T10:01:15.270343+00:00",
+    "sha256": "b1fd2c7bdeaf6843c70f6f5f7c637bf3da725334a2c925a0438d5b8ff8e917a9",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/dev-readme.txt",
+    "url": "https://github.com/docmirror/dev-sidecar/blob/bf1d8986ae18aa741381722fad298f4d0f808b1d/README.md",
+    "commit": "bf1d8986ae18aa741381722fad298f4d0f808b1d",
+    "collected_at": "2026-11-26T10:01:15.262343+00:00",
+    "sha256": "b6c5622abee6fa37fb07cbc72b03f2ec41c465bfb4bbe6f4e2edde94c998ec6f",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/dev-tree.txt",
+    "url": "https://api.github.com/repos/docmirror/dev-sidecar/git/trees/bf1d8986ae18aa741381722fad298f4d0f808b1d?recursive=1",
+    "commit": null,
+    "collected_at": "2026-11-26T09:59:48.178304+00:00",
+    "sha256": "f1434805c9da42801f4c8d8c22545c92db3695bf0fea716730464968f61b693a",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/egress-rdap.json",
+    "url": "https://rdap.apnic.net/ip/[REDACTED_LOCAL_IDENTITY]",
+    "commit": null,
+    "collected_at": "2026-11-26T10:03:28.734464+00:00",
+    "sha256": "2ef7882147703aba0d642aee9a3651c7f36ea4b49793bfae480d1ba833f8b11e",
+    "transport": "curl, existing environment HTTP proxy; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null,
+    "original_snapshot_sha256": "13c7bf0ca6a0e9dc6a6c2db789d8ef1841be1317c79a00f3db7920505857131b",
+    "public_release_modified": true
+  },
+  {
+    "file": "sources/fast-domainconfig.txt",
+    "url": "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub.Configuration/DomainConfig.cs",
+    "commit": "51cc1553d241076fb864f137fcd58ed44c4a5a91",
+    "collected_at": "2026-11-26T10:02:45.298417+00:00",
+    "sha256": "60024168b911a9e3bef369e248dabd9a4a80f03d09db4382fe396f0e67255a47",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast-github.txt",
+    "url": "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json",
+    "commit": "51cc1553d241076fb864f137fcd58ed44c4a5a91",
+    "collected_at": "2026-11-26T10:01:48.434366+00:00",
+    "sha256": "9eb7d8e5970a4df329663d024e3dce0dc612bef434466830e3b4a4621197e1a8",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast-handler.txt",
+    "url": "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub.Http/HttpClientHandler.cs",
+    "commit": "51cc1553d241076fb864f137fcd58ed44c4a5a91",
+    "collected_at": "2026-11-26T10:01:48.446367+00:00",
+    "sha256": "c660669c9ed2fcf64a5225fa67acf54a6e01b5bdb1bec28610edbd2b2d4f60e9",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast-repo.txt",
+    "url": "https://api.github.com/repos/WangGithubUser/FastGithub",
+    "commit": null,
+    "collected_at": "2026-11-26T10:01:29.358352+00:00",
+    "sha256": "00c44b0a074bb365a5203f69f5423cca5710a8da08364c15abff9906d360d53a",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast-snipattern.txt",
+    "url": "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub.Configuration/TlsSniPattern.cs",
+    "commit": "51cc1553d241076fb864f137fcd58ed44c4a5a91",
+    "collected_at": "2026-11-26T10:05:05.302589+00:00",
+    "sha256": "f39f5cc8c414febd955956a38c06023d35a8d63ce453fbbd3dd5c5e82e8f7905",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast-tree.txt",
+    "url": "https://api.github.com/repos/WangGithubUser/FastGithub/git/trees/master?recursive=1",
+    "commit": null,
+    "collected_at": "2026-11-26T10:01:15.294343+00:00",
+    "sha256": "2456922d9eea7a726e7951796e5d6b830d96d510c6c94e52734fb13a3eaf66ca",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "FastGithub third-party fork; official repository returned404",
+    "version_note": null
+  },
+  {
+    "file": "sources/fast.txt",
+    "url": "https://api.github.com/repos/dotnetcore/FastGithub",
+    "commit": null,
+    "collected_at": "2026-11-26T09:59:48.326304+00:00",
+    "sha256": "0ab317b343ee263129e7ca6e131fae56545d2550142f01429699f5161da79c80",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/pixiv-public-resource.txt",
+    "url": "https://github.com/ww-rm/pixivrank/blob/3f0cea423e38bafe9ad71af371ff6e2084532274/2026/08/24/monthly.json",
+    "commit": "3f0cea423e38bafe9ad71af371ff6e2084532274",
+    "collected_at": "2026-11-26T10:10:24.947164+00:00",
+    "sha256": "16df63ada504adb1ffb3ae8fb474cb3d1310785cbf0b50e48c1efba301df8080",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/pixiv-resource-commit.txt",
+    "url": "https://api.github.com/repos/ww-rm/pixivrank/commits?path=2026/08/24/monthly.json&per_page=1",
+    "commit": null,
+    "collected_at": "2026-11-26T10:17:05.724093+00:00",
+    "sha256": "c2ad219030505c8d198e3c759e8318f2a2ef65f67987756d1614535daca6ade4",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/steam-handler.txt",
+    "url": "https://github.com/BeyondDimension/SteamTools/blob/69c9494ddd48846b0091b10290fecda086cf4419/src/BD.WTTS.Client.Plugins.Accelerator.ReverseProxy/Services.Implementation/Http/ReverseProxyHttpClientHandler.cs",
+    "commit": "69c9494ddd48846b0091b10290fecda086cf4419",
+    "collected_at": "2026-11-26T10:01:15.286343+00:00",
+    "sha256": "6121849f64ca7614147be36243bbf7356d6c6a4228913bbf419ff7997bf37748",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/steam-issues-full.json",
+    "url": "https://github.com/BeyondDimension/SteamTools/issues?q=SNI",
+    "commit": null,
+    "collected_at": "2026-11-26T10:01:15.306343+00:00",
+    "sha256": "31afd3afe88e5f2ba2582274b740bc558038b690326367ccee4f110a247a7fda",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/steam-issues.txt",
+    "url": "https://api.github.com/search/issues?q=repo:BeyondDimension/SteamTools+SNI&per_page=5",
+    "commit": null,
+    "collected_at": "2026-11-26T09:59:48.334304+00:00",
+    "sha256": "e5ce582d279c6e90bd092f60c159c625f9403aedfd7d79d7b16475ce34ab05ff",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/steam-readme.txt",
+    "url": "https://github.com/BeyondDimension/SteamTools/blob/69c9494ddd48846b0091b10290fecda086cf4419/README.md",
+    "commit": "69c9494ddd48846b0091b10290fecda086cf4419",
+    "collected_at": "2026-11-26T10:01:29.370352+00:00",
+    "sha256": "9ddf6938ddb49ad20ab619ac0bd63160412db157f4709b075637ad31dcacae82",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/steam-tree.txt",
+    "url": "https://api.github.com/repos/BeyondDimension/SteamTools/git/trees/69c9494ddd48846b0091b10290fecda086cf4419?recursive=1",
+    "commit": null,
+    "collected_at": "2026-11-26T09:59:48.286304+00:00",
+    "sha256": "c2ea61df6a22bdb18f7b9773f6b718a4a98a5551b7794628ee6205bea2386a95",
+    "transport": "GitHub connected read-only tool; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": null
+  },
+  {
+    "file": "sources/watt-live-rules.json",
+    "url": "https://api.steampp.net/api/accelerate/all",
+    "commit": null,
+    "collected_at": "2026-11-26T10:03:29.194464+00:00",
+    "sha256": "3488b5238dfcff820726658b988203e6385502fa040f75520eca531ca45b454e",
+    "transport": "curl, existing environment HTTP proxy; NOT measurement egress",
+    "authority": "project source or issue; issue assertions are unverified candidates",
+    "version_note": "live API has no declared commit; use collection time and content hash",
+    "original_snapshot_sha256": "fb4f631421abe32169acd4d8e7a15f55540ee40e30c3fa731783fb1f01f11f5d",
+    "public_release_modified": true
+  }
+]

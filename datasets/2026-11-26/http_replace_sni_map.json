@@ -1,0 +1,1665 @@
+{
+  "apkmirror.com": {
+    "alternatives": [
+      "none"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "none",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:42",
+          "raw/probes.jsonl:2567",
+          "raw/probes.jsonl:4253"
+        ],
+        "ip": "104.17.66.215",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "none",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:45",
+          "raw/probes.jsonl:2557",
+          "raw/probes.jsonl:4243"
+        ],
+        "ip": "104.17.65.215",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "none",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:50",
+          "raw/probes.jsonl:2572",
+          "raw/probes.jsonl:4252"
+        ],
+        "ip": "2606:4700::6811:45d7",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "cdn.steamcommunity.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'cdn.steamcommunity.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:905",
+          "raw/probes.jsonl:2343",
+          "raw/probes.jsonl:4046"
+        ],
+        "ip": "184.28.81.137",
+        "path": "/public/shared/css/motiva_sans.css",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'cdn.steamcommunity.com\\' doesn\\'t match either of \\'a248.e.akamai.net\\', \\'*.akamaihd-staging.net\\', \\'*.akamaihd.net\\', \\'*.akamaized-staging.net\\', \\'*.akamaized.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:929",
+          "raw/probes.jsonl:2361",
+          "raw/probes.jsonl:4058"
+        ],
+        "ip": "184.28.81.147",
+        "path": "/public/shared/css/motiva_sans.css",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "docker.io": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:216",
+          "raw/probes.jsonl:2734",
+          "raw/probes.jsonl:4427"
+        ],
+        "ip": "184.196.61.15",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:217",
+          "raw/probes.jsonl:2731",
+          "raw/probes.jsonl:4423"
+        ],
+        "ip": "34.235.79.118",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:218",
+          "raw/probes.jsonl:2736",
+          "raw/probes.jsonl:4433"
+        ],
+        "ip": "2600:1f18:2148:bc00:3c5a:6582:ebd6:8e5b",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "dropbox.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:227",
+          "raw/probes.jsonl:2757",
+          "raw/probes.jsonl:4455"
+        ],
+        "ip": "162.125.248.18",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:230",
+          "raw/probes.jsonl:2761",
+          "raw/probes.jsonl:4456"
+        ],
+        "ip": "2620:100:6040:18::a27d:f812",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "duckduckgo.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:240",
+          "raw/probes.jsonl:2766",
+          "raw/probes.jsonl:4467"
+        ],
+        "ip": "52.250.42.157",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "external-content.duckduckgo.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "404": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:281",
+          "raw/probes.jsonl:2820",
+          "raw/probes.jsonl:4512"
+        ],
+        "ip": "52.250.30.213",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "forum.f-droid.org": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:306",
+          "raw/probes.jsonl:2833",
+          "raw/probes.jsonl:4528"
+        ],
+        "ip": "37.218.242.53",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:317",
+          "raw/probes.jsonl:2835",
+          "raw/probes.jsonl:4529"
+        ],
+        "ip": "2a00:c6c0:0:151:3::53",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "gist.github.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "http_status_counts": {
+          "200": 4
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gist.github.com\\' doesn\\'t match either of \\'github.com\\', \\'www.github.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:322",
+          "raw/probes.jsonl:2847",
+          "raw/probes.jsonl:4535",
+          "raw/confirm.jsonl:21"
+        ],
+        "ip": "20.169.109.160",
+        "path": "/discover",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gist.github.com\\' doesn\\'t match either of \\'github.com\\', \\'www.github.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/confirm.jsonl:4",
+          "raw/confirm.jsonl:9",
+          "raw/confirm.jsonl:14"
+        ],
+        "ip": "172.182.252.133",
+        "path": "/discover",
+        "ip_origin": "previous_doh_original"
+      }
+    ]
+  },
+  "gn-web-assets.api.bbc.com": {
+    "alternatives": [
+      "static-web-assets.gnl-common.bbcverticals.com"
+    ],
+    "also_supports_omit": false,
+    "replacement_necessary_in_tested_modes": true,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "static-web-assets.gnl-common.bbcverticals.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gn-web-assets.api.bbc.com\\' doesn\\'t match \\'*.gnl-common.bbcverticals.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:334",
+          "raw/probes.jsonl:2870",
+          "raw/probes.jsonl:4559"
+        ],
+        "ip": "13.249.126.107",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "static-web-assets.gnl-common.bbcverticals.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'gn-web-assets.api.bbc.com\\' doesn\\'t match \\'*.gnl-common.bbcverticals.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:337",
+          "raw/probes.jsonl:2874",
+          "raw/probes.jsonl:4562"
+        ],
+        "ip": "13.249.126.119",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "i.pximg.net": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:390",
+          "raw/probes.jsonl:2921",
+          "raw/probes.jsonl:4621"
+        ],
+        "ip": "210.140.139.134",
+        "path": "/c/128x128/img-master/img/2026/07/28/00/00/23/147711670_p0_square1200.jpg",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:392",
+          "raw/probes.jsonl:2924",
+          "raw/probes.jsonl:4623"
+        ],
+        "ip": "210.140.139.138",
+        "path": "/c/128x128/img-master/img/2026/07/28/00/00/23/147711670_p0_square1200.jpg",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:393",
+          "raw/probes.jsonl:2925",
+          "raw/probes.jsonl:4626"
+        ],
+        "ip": "210.140.139.150",
+        "path": "/c/128x128/img-master/img/2026/07/28/00/00/23/147711670_p0_square1200.jpg",
+        "ip_origin": "rule_override:pximg.net"
+      }
+    ]
+  },
+  "ms-sso.copilot.microsoft.com": {
+    "alternatives": [
+      "microsoft.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "microsoft.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:549",
+          "raw/probes.jsonl:3078",
+          "raw/probes.jsonl:4778"
+        ],
+        "ip": "20.190.190.195",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "microsoft.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:550",
+          "raw/probes.jsonl:3081",
+          "raw/probes.jsonl:4780"
+        ],
+        "ip": "20.190.190.196",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "microsoft.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'ms-sso.copilot.microsoft.com\\' doesn\\'t match either of \\'graph.windows.net\\', \\'*.aadg.windows.net\\', \\'*.aadkds.ppe.reporting.msidentity.com\\', \\'*.aadkds.prd.reporting.msidentity.com\\', \\'*.accesscontrol.aadtst3.windows-int.net\\', \\'*.accesscontrol.windows-ppe.net\\', \\'*.accesscontrol.windows.net\\', \\'*.adls.aadkds.ppe.reporting.msidentity.com\\', \\'*.adls.aadkds.prd.reporting.msidentity.com\\', \\'*.adti.aadkds.ppe.reporting.msidentity.com\\', \\'*.adti.aadkds.prd.reporting.msidentity.com\\', \\'*.authapp.net\\', \\'*.b2clogin.com\\', \\'*.cpim.windows.net\\', \\'*.d2k.aadkds.ppe.reporting.msidentity.com\\', \\'*.d2k.aadkds.prd.reporting.msidentity.com\\', \\'*.gateway.windows.net\\', \\'*.login.live-int.com\\', \\'*.login.live.com\\', \\'*.login.microsoft.com\\', \\'*.login.microsoftonline.com\\', \\'*.login.windows-ppe.net\\', \\'*.logincert.microsoft.com\\', \\'*.logincert.windows-ppe.net\\', \\'*.microsoftaik-int.azure-int.net\\', \\'*.microsoftaik.azure.net\\', \\'*.pt.aadg.msidentity.com\\', \\'*.r.login.microsoft.com\\', \\'*.r.login.microsoftonline.com\\', \\'*.r.prd.aadg.msidentity.com\\', \\'*.windows-ppe.net\\', \\'aadcdn.privatelink.msidentity.com\\', \\'aadcdnimages.privatelink.msidentity.com\\', \\'aadg.windows.net\\', \\'aadgv6.ppe.windows.net\\', \\'aadgv6.windows.net\\', \\'accesscontrol.aadtst3.windows-int.net\\', \\'api.password.ccsctp.com\\', \\'api.passwordreset.microsoftonline.com\\', \\'autologon.microsoftazuread-sso.com\\', \\'clientconfig.microsoftonline-p-int.net\\', \\'clientconfig.microsoftonline-p.net\\', \\'directoryproxy.ppe.windows.net\\', \\'directoryproxy.windows.net\\', \\'gatewayforking.windows.net\\', \\'graph.ppe.windows.net\\', \\'login.live-int.com\\', \\'login.live.com\\', \\'login.microsoft-ppe.com\\', \\'login.microsoft.com\\', \\'login.microsoftonline-p.com\\', \\'login.microsoftonline.com\\', \\'login.windows.net\\', \\'logincert.microsoftonline.com\\', \\'microsoftaik-int.azure-int.net\\', \\'microsoftaik.azure.net\\', \\'nexus.microsoftonline-p-int.com\\', \\'nexus.microsoftonline-p.com\\', \\'nexus.passport-int.com\\', \\'password.ccsctp.com\\', \\'passwordreset.microsoftonline.com\\', \\'ppe.aadcdn.privatelink.msidentity.com\\', \\'sts.windows.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:557",
+          "raw/probes.jsonl:3086",
+          "raw/probes.jsonl:4785"
+        ],
+        "ip": "2603:1037:1:128::9",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "nyaa.si": {
+    "alternatives": [
+      "ddos-guard.net"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "ddos-guard.net",
+        "http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "http_status_counts": {
+          "200": 4
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'nyaa.si\\' doesn\\'t match either of \\'*.ddos-guard.net\\', \\'ddos-guard.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:559",
+          "raw/probes.jsonl:3106",
+          "raw/probes.jsonl:4787",
+          "raw/confirm.jsonl:23"
+        ],
+        "ip": "186.2.163.20",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "onedrive.live.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:567",
+          "raw/probes.jsonl:3100",
+          "raw/probes.jsonl:4796"
+        ],
+        "ip": "13.107.137.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:566",
+          "raw/probes.jsonl:3101",
+          "raw/probes.jsonl:4795"
+        ],
+        "ip": "13.107.139.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "reddit.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:1027",
+          "raw/probes.jsonl:2468",
+          "raw/probes.jsonl:4165"
+        ],
+        "ip": "2a04:4e42:200::396",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "redditmedia.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "301": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'redditmedia.com\\' doesn\\'t match either of \\'*.reddit.com\\', \\'reddit.com\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:616",
+          "raw/probes.jsonl:3162",
+          "raw/probes.jsonl:4848"
+        ],
+        "ip": "2a04:4e42:600::396",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "skyapi.onedrive.live.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'skyapi.onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:667",
+          "raw/probes.jsonl:3203",
+          "raw/probes.jsonl:4900"
+        ],
+        "ip": "150.171.22.11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [],
+        "insecure_http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "http_status_counts": {
+          "400": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": true,
+        "certificate_errors": [
+          "{'chain': True, 'original_hostname': False, 'error': '(\"hostname \\'skyapi.onedrive.live.com\\' doesn\\'t match \\'*.azureedge.net\\'\",)'}"
+        ],
+        "evidence_refs": [
+          "raw/probes.jsonl:672",
+          "raw/probes.jsonl:3202",
+          "raw/probes.jsonl:4901"
+        ],
+        "ip": "2620:1ec:50::11",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "startpage.com": {
+    "alternatives": [
+      "www.baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "www.baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "303": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:685",
+          "raw/probes.jsonl:3220",
+          "raw/probes.jsonl:4914"
+        ],
+        "ip": "67.63.52.232",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "steamcommunity.com": {
+    "alternatives": [
+      "baidu.com",
+      "www.valvesoftware.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "www.valvesoftware.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:1052",
+          "raw/probes.jsonl:2504",
+          "raw/probes.jsonl:4197"
+        ],
+        "ip": "23.62.176.223",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:1062",
+          "raw/probes.jsonl:2514",
+          "raw/probes.jsonl:4210"
+        ],
+        "ip": "23.62.176.223",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "update.greasyfork.org": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:751",
+          "raw/probes.jsonl:3297",
+          "raw/probes.jsonl:4996"
+        ],
+        "ip": "96.126.98.220",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:752",
+          "raw/probes.jsonl:3301",
+          "raw/probes.jsonl:4997"
+        ],
+        "ip": "2600:3c01::f03c:95ff:fe58:20d3",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "web-static.archive.org": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "404": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:795",
+          "raw/probes.jsonl:3333",
+          "raw/probes.jsonl:5040"
+        ],
+        "ip": "207.241.237.2",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "www.dropbox.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:805",
+          "raw/probes.jsonl:3348",
+          "raw/probes.jsonl:5046"
+        ],
+        "ip": "2620:100:6017:18::a27d:212",
+        "path": "/",
+        "ip_origin": "doh_original"
+      },
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "200": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:808",
+          "raw/probes.jsonl:3352",
+          "raw/probes.jsonl:5045"
+        ],
+        "ip": "162.125.2.18",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "www.quora.com": {
+    "alternatives": [
+      "fs.quoracdn.net"
+    ],
+    "also_supports_omit": false,
+    "replacement_necessary_in_tested_modes": true,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "fs.quoracdn.net",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "403": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:1022",
+          "raw/probes.jsonl:2455",
+          "raw/probes.jsonl:4168"
+        ],
+        "ip": "162.159.153.247",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  },
+  "www.steamcommunity.com": {
+    "alternatives": [
+      "baidu.com"
+    ],
+    "also_supports_omit": true,
+    "replacement_necessary_in_tested_modes": false,
+    "original_http_observed_native_endpoint": false,
+    "evidence": [
+      {
+        "mode": "replace",
+        "sni": "baidu.com",
+        "http_rounds": [
+          1,
+          2,
+          3
+        ],
+        "strict_https_rounds": [
+          1,
+          2,
+          3
+        ],
+        "insecure_http_rounds": [],
+        "http_status_counts": {
+          "302": 3
+        },
+        "confirmed_same_ip_sni_difference": true,
+        "paired_success_original_tls_failure_rounds": [
+          1,
+          2,
+          3
+        ],
+        "certificate_exception_needed_for_verified_rounds": false,
+        "certificate_errors": [],
+        "evidence_refs": [
+          "raw/probes.jsonl:828",
+          "raw/probes.jsonl:3369",
+          "raw/probes.jsonl:5061"
+        ],
+        "ip": "23.14.132.227",
+        "path": "/",
+        "ip_origin": "doh_original"
+      }
+    ]
+  }
+}

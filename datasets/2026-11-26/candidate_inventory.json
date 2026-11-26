@@ -1,0 +1,2778 @@
+[
+  {
+    "hostname": "1lib.sk",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "a.pixiv.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "accounts.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "adserver.wenxuecity.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "aem.dropbox.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "affiliate.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ajax.googleapis.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "amazon.co.jp",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "analytics.githubassets.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api.dso.docker.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api.fanbox.cc",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+      "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/BeyondDimension/SteamTools/issues/4160",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "api1.origin.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "apkmirror.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "app-api.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "app.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "appcenter.ms",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "appledaily.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "apps.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "archive.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "archiveprogram.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "arkoselabs.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "artstation.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "assets-cdn.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "assets.help.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "assets.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars.akamai.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/BeyondDimension/SteamTools/issues/4160"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars.fastly.steamstatic.com",
+    "source_urls": [
+      "https://github.com/BeyondDimension/SteamTools/issues/4160"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/BeyondDimension/SteamTools/issues/4160"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars0.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars1.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars2.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "avatars3.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "badges.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "bandcamp.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "bbc.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "bits.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "blog.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "blog.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "brand.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "bugs.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "camo.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "canary-api.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "canary.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "canary.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn-canary.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn-ptb.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn.akamai.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn.jsdelivr.net",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cdn.steamcommunity.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "central.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "challenges.cloudflare.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "checkout.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "classroom.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "click.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "clientconfig.akamai.steamstatic.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "clips-media-assets2.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "clips.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cloud.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cn.nytimes.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cn.vuejs.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "codeload.github.com",
+    "source_urls": [
+      "https://github.com/docmirror/dev-sidecar/issues/684",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "collector.github.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "comic.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "community.akamai.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "community.cloudflare.steamstatic.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "community.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "costream.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "count.wenxuecity.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "countess.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "cvp.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dashboard.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "desktop.docker.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "desktop.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "desktop.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dev.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "developer.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "deviantart.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "deviantart.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dic.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "discord.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "discord.gg",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "discordapp.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "discordcdn.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "discuss.dev.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "disqus.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dl.discordapp.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dl.dropboxusercontent.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "docker.io",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "docs.docker.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "docs.github.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "donate.epochtimes.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dot.sb",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "downloads.openwrt.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dropbox-dns.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dropbox.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dropboxapi.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "duckduckgo.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "dw.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "e-hentai.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "education.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "embed.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "en-dic.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "en.wikipedia.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://www.wikipedia.org/"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "engineering.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "enterprise.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "epochtimes.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "euronews.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "exhentai.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "extension-files.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "extensions-discovery-images.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "external-content.duckduckgo.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "factory.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fanatical.imgix.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fanbox.cc",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fandom.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fastly.jsdelivr.net",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fdroid.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "feedback.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "files.nexus-cdn.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fonts.googleapis.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "fonts.gstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "forum.f-droid.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "g.static.mega.co.nz",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gateway.discord.gg",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gds-vhs-drops-campaign-images.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ghcc.githubassets.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gist.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "github-releases.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "github.dev",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "github.githubassets.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "github.io",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "githubapp.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "githubstatus.com",
+    "source_urls": [
+      "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "githubusercontent.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gn-web-assets.api.bbc.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "goods.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "google.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gql.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "gravatar.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "greasyfork.org",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "guides.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "hb.imgix.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "hcaptcha.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "help.github.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "help.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "help.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "hub.docker.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i.epochtimes.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i.imgur.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i.pximg.net",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/ww-rm/pixivrank/blob/main/2026/08/24/monthly.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i.stack.imgur.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i.ytimg.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i18n.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "i18n.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "id-cdn.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "id.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "images-eds.xboxlive.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "images-ext-1.discordapp.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "images-ext-2.discordapp.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "img.shields.io",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "imgur.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "imp.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "in.appcenter.ms",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ingest.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "inspector.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "instagram.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "irc-ws-r.chat.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "irc-ws.chat.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "jsd.proxy.aks.moe",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "jsdelivr.pai233.top",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "kobo.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "lab.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "link.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "link.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "login.docker.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "login.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "m.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "maps.wikimedia.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "market.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mastodon.social",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "maxcdn.bootstrapcdn.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "media.discordapp.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "media.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mediawiki.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "medium.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "meetups.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mega.co.nz",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mega.io",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mega.nz",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "merch.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mew.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mi.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mobile.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "mod.io",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ms-sso.copilot.microsoft.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "music.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "nexusmods.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "nicovideo.jp",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "nyaa.si",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "nyt.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "nytimes.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "oauth.secure.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "objects-origin.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "onedrive.live",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "onedrive.live.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "opengraph.githubassets.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "origin-a.akamaihd.net",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "packages.elastic.co",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pages.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "panels.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "partner.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "passport.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pax.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pax.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "phncdn.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pinimg.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pinterest.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pinterest.info",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "player.m7g.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "player.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ppa.launchpad.net",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "premium-files.nexus-cdn.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "printer.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "printer.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ptb.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ptb.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "pubsub-edge.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "qa.nicovideo.jp",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "quora.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "raw.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "raw.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/WangGithubUser/FastGithub/blob/51cc1553d241076fb864f137fcd58ed44c4a5a91/FastGithub/appsettings/appsettings.github.json",
+      "https://github.com/github/gitignore/blob/main/Python.gitignore",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "raw.incept.pw",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "redd.it",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "reddit.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "redditmedia.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "registry.npmjs.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "repo1.maven.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "resources.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "rivals.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "safety.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "safety.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "scholar.googleusercontent.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "scratch.mit.edu",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "sensei.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "services.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "singlelogin.re",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "sings.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "sketch.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "skyapi.onedrive.live.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "source.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "spade.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ssl.gstatic.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "startpage.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "static3.cdn.ubi.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "status.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "status.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "steam-chat.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "steamcdn-a.akamaihd.net",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "steamcommunity.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "steamuserimages-a.akamaihd.net",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "stitch.withgoogle.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "storage.live.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "store-images.s-microsoft.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "store.akamai.steamstatic.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "store.steampowered.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "store.ubisoft.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "stream.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "streamkit.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "streamkit.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "streamon.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "supervisor.ext-twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "support-assets.githubassets.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "support-dev.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "support.discord.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "support.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "support.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "supporter-files.nexus-cdn.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "themes.googleusercontent.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "thetvdb.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "trowel.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "ttv-redirect.m7g.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "update.greasyfork.org",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "upload.wikimedia.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "uploads.github.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "uptodown.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "url7195.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "url9177.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "url9624.discordapp.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "us-west-2.uploads-regional.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "user-images.githubusercontent.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "usher.ttvnw.net",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "v2ex.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "vercel.app",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "vimeo.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "vod-metro.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "vod-secure.twitch.tv",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "vod-storyboards.twitch.tv",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "web-static.archive.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wenxuecity.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikibooks.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikidata.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikimedia.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikinews.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikipedia.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikiquote.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikisource.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikiversity.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wikivoyage.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wiktionary.org",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "wixmp.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/pac"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.bbc.co.uk",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.bbc.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.docker.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.dropbox.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.github.com",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.github.io",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.google.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.gstatic.com",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.pixiv.net",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.quora.com",
+    "source_urls": [
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.steamcommunity.com",
+    "source_urls": [
+      "https://api.steampp.net/api/accelerate/all"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "www.twitch.tv",
+    "source_urls": [
+      "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json"
+    ],
+    "selected_for_test": false,
+    "classification": "candidate_only"
+  },
+  {
+    "hostname": "zh.wikipedia.org",
+    "source_urls": [
+      "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+      "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+      "https://www.wikipedia.org/"
+    ],
+    "selected_for_test": true,
+    "classification": "candidate_only"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "all_hosts": 331,
+  "focus_hosts": 122,
+  "verified_endpoint_mode_success_groups": 449,
+  "same_ip_host_path_sni_and_three_rounds_verified": true,
+  "original_success_does_not_exclude_capability": true
+}

@@ -1,0 +1,2132 @@
+[
+  {
+    "pattern": ".fanbox.cc",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".appledaily.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".e-hentai.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".v2ex.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".discord.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".discordapp.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".discord.gg",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".nicovideo.jp",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".theepochtimes.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".mediawiki.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikipedia.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikiquote.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikinews.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikiversity.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wiktionary.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikibooks.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikivoyage.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikisource.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikidata.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wikimedia.org",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".scratch.mit.edu",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".event-engineering.twitch.tv",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".singlelogin.re",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".deviantart.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".deviantart.net",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".wixmp.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.1lib.sk",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.singlelogin.re",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.scratch.mit.edu",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nytimes.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.twitch.tv",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nicovideo.jp",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.net",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.deviantart.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.deviantart.net",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wixmp.com",
+    "source_url": "https://github.com/URenko/Accesser/blob/8602c3e6a50e0d51345aecca8860a59b87d70762/accesser/rules.toml",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.st.dl.eccdnx.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pdx01.abs.hls.ttvnw.net",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.twitch.tv",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.githubusercontent.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fandom.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nexusmods.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.mega.co.nz",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.mega.io",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.mega.nz",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.dl.dropboxusercontent.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pinterest.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pinimg.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pinterest.info",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pinterest.jp",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pinterest.kr",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.artstation.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.imgur.com",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vercel.app",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.appcenter.ms",
+    "source_url": "https://api.steampp.net/api/accelerate/all",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ghproxy.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ghp.ci",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.kkgithub.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.dgithub.xyz",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.blog",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.live.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.s-microsoft.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.xboxlive.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.mihoyo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.elastic.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bilicomic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cmicapm.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare-cn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.microsoftonline.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.msedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*kaspersky*.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.upd.kaspersky.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.lanhuapp.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.soboten.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.sandboxie-plus.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wuyou.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pyecharts.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bcloudlink.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.qijishow.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.z-lib.fo",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.finalshell.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.minebbs.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.spigotmc.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.virustotal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gitlab.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.deepseek.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*steaminventoryhelper.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youdemai.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.casualthink.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "cn.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*github*.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gitbook.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nodejs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.npmjs.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wikimedia.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.azureedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudfront.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bing.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.discourse-cdn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gravatar.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.docker.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vueuse.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.elastic.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.optimizely.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.stackpathcdn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fastly.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.233v2.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.v2fly.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.telegram.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.amazon.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googleapis.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.google-analytics.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflareinsights.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.intlify.dev",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.segment.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.shields.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.jsdelivr.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.z-library.sk",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.zlibrary*.se",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.discord.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wikipedia-on-ipfs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.chatgpt.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.oaiusercontent.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.huggingface.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fanbox.cc",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.onesignal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.greasyfork.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cn-greasyfork.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.notepad-plus-plus.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[^/]+){2,}/?(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[\\\\w-.]+){2,}/?(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^((/[^/]+){2,})/raw((/[^/]+)+\\\\.(jpg|jpeg|png|gif))(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^((/[^/]+){2,})/raw((/[^/]+)+\\\\.js)(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[^/]+)*/[^./]+\\\\.(svg|png|gif|jpg|jpeg|ico|js|css)(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^/(([^/]+/){3}issues/\\\\d+)?(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.githubusercontent.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gravatar.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.windows.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googleapis.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "/recaptcha/.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(?!.*(translate-pa).google(?:apis|usercontent)?.com).*google(?:apis|usercontent)?.com$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*(youtube.com|gstatic.com|youtube.nocookie.com|youtu.be|ggpht.com|i.ytimg.com|blogger.com|doodles.google|about.google|android.com|antigravity.google)$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*\\\\.google\\\\.com(\\\\.\\\\w+)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(?<pre>.*).googlevideo.com$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "/recaptcha/.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pximg.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nikke-global.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtube.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtu.be",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtube-nocookie.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ggpht.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^/.*\\\\.(js|css|png|jpg|jpeg|gif|json)(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.huggingface.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*z-library.sk",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*z-lib.help",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*(wikipedia|wikimedia|wikinews|wiktionary|wikiversity|wikidata|wikiquote|wikivoyage|wikifunctions|wikibooks).org$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*w.wiki",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*reddit.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redditstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redd.it",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redditmedia.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*steamcommunity.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(?!/discussions|/Profile|/app.*/discussions).*$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(?!.*cloudflare).*steamstatic.com$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*duckduckgo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*onedrive.live.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*dropbox.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*f-droid.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*apkmirror.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.claude.ai",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*archive.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*\\\\?DS_DOWNLOAD$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*\\\\?DS_DOWNLOAD$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*\\\\?DS_DOWNLOAD$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*\\\\?DS_DOWNLOAD$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.instagram.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cdninstagram.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.intercom.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*startpage.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.githubusercontent.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fanbox.cc",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(aistudio|.*pa.clients6|apis|gemini|console.cloud|notebooklm|mail).google.com$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "(*account*|scholar).google.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(?!fonts).*(with)?google(apis|usercontent)?.com.*$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(.*\\\\.)?usercontent\\\\.goog$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*(youtube.com|gstatic.com|youtube.nocookie.com|youtu.be|ggpht.com|i.ytimg.com|blogger.com|doodles.google|about.google|android.com|antigravity.google)$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtube.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtu.be",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youtube-nocookie.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ggpht.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.huggingface.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.greasyfork.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cn-greasyfork.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.instagram.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cdninstagram.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*z-library.sk",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*z-lib.help",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^.*(wikipedia|wikimedia|wikinews|wiktionary|wikiversity|wikidata|wikiquote|wikivoyage|wikifunctions).org$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*w.wiki",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*reddit.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redditstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redd.it",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*redditmedia.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.steamcommunity.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*twimg.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*twitter.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*t.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*duckduckgo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*onedrive.live.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*dropbox.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*f-droid.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*apkmirror.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*startpage.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.claude.ai",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*archive.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.icloud.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.lenovo.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "127.*.*.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "192.168.*.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "cn.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "192.168.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*docker*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.xn--ngstr-lra8j.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googlevideo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gvt1.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.jetbrains.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.azureedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.stackoverflow.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.electronjs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.amazonaws.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.yarnpkg.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudfront.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vuepress.vuejs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gh.docmirror.top",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pypi.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pximg.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.onesignal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.iubenda.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.brave.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vsassets.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*docker*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.xn--ngstr-lra8j.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googlevideo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gvt1.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.jetbrains.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.azureedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.stackoverflow.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*github*.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.electronjs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.amazonaws.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.yarnpkg.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudfront.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vuepress.vuejs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gh.docmirror.top",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pypi.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pximg.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.onesignal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.iubenda.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.brave.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*duckduckgo.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googleapis.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vsassets.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/index.js",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[\\\\w-.]+){2,}/?(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[^/]+){2}/releases/download/.*$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^(/[^/]+){2}/archive/.*\\\\.(zip|tar.gz)$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^((/[^/]+){2,})/raw((/[^/]+)+\\\\.(jpg|jpeg|png|gif))(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "^((/[^/]+){2,})/raw((/[^/]+)+\\\\.js)(\\\\?.*)?$",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "/recaptcha/.*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": ".*",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.jetbrains.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.azureedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.stackoverflow.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.icloud.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.lenovo.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.windows.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ghproxy.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.ghp.ci",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.kkgithub.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bilicomic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cmicapm.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare-cn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.microsoftonline.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.msecnd.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.msedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*kaspersky*.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.upd.kaspersky.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.sandboxie-plus.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wuyou.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pyecharts.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bcloudlink.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.qijishow.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.z-lib.fo",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.finalshell.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.minebbs.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.spigotmc.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.virustotal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.youdemai.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.casualthink.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*github*.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.nodejs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.npmjs.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wikimedia.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.v2ex.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.azureedge.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudfront.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.bing.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.discourse-cdn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gravatar.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.docker.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.vueuse.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.elastic.co",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.optimizely.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.stackpathcdn.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fastly.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflare.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.233v2.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.v2fly.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.telegram.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.amazon.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.googleapis.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.gstatic.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.google-analytics.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.cloudflareinsights.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.intlify.dev",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.segment.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.shields.io",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.jsdelivr.net",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.z-library.sk",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.zlibrary*.se",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.wikipedia-on-ipfs.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.oaiusercontent.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.pixiv.org",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.fanbox.cc",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.onesignal.com",
+    "source_url": "https://github.com/Blue-Frontier/ds-core/blob/8882b035d859d0f9769df8eeb5d18fdb0e59f85a/core/src/config/remote_config.json5",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.mod.io",
+    "source_url": "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  },
+  {
+    "pattern": "*.github.io",
+    "source_url": "https://github.com/linuxjinjin/steam-community/blob/7edb946125696164903e20c8a62a489d0edaec25/steamcommunity_302.caddy.json",
+    "expansion": "only explicitly documented hostnames in candidates.json; no invented subdomains"
+  }
+]
